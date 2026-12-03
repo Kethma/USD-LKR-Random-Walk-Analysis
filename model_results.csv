@@ -1,0 +1,40 @@
+Statistic,Value
+Observations (levels),2596
+Increments n,2595
+Start date,2016-01-01
+End date,2026-10-09
+X0 (LKR/USD),144.0823
+XT (LKR/USD),330.9424
+Drift mu-hat (LKR/day),0.072008
+SD sigma-hat (LKR/day),1.405173
+Variance sigma-hat^2,1.974512
+t-stat of drift,2.610466
+Skewness of increments,4.040072
+Excess kurtosis,135.7642
+ADF level p-value,0.303486
+ADF differences p-value,0.0
+Ljung-Box Q(10),405.926064
+Ljung-Box p-value,0.0
+ACF lag 1,0.251305
+ACF lag 2,0.205098
+ACF lag 3,0.085269
+ACF lag 4,0.032949
+ACF lag 5,0.028688
+ACF lag 6,0.00249
+ACF lag 7,0.011358
+ACF lag 8,0.042488
+ACF lag 9,0.133879
+ACF lag 10,0.147721
+Variance ratio VR(1),1.0
+Variance ratio VR(5),1.732262
+Variance ratio VR(10),2.027646
+Variance ratio VR(20),2.821155
+Variance ratio VR(60),4.755956
+SD 2016-2021 (pre-float),0.53316
+SD Mar 2022-Dec 2022 (crisis),3.283389
+SD 2023-2026,1.63606
+"1-day RMSE last 250, no drift",1.64994
+"1-day RMSE last 250, drift",1.646549
+250-day forecast mean,348.944336
+250-day 95% lower,305.397564
+250-day 95% upper,392.491109
